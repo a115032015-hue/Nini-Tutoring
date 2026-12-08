@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡方式與預約 FAQ｜nini家教網</title>
+  <meta name="description" content="加入 nini家教網官方 LINE@ 預約國小全科陪讀試教，並查看試教時間、現金支付與換師等常見問題。">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">nini家教網</span>
+        <span class="brand-tagline">國小全科陪讀 × 學習習慣養成</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="開啟主導覽選單"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="team.html" class="nav-link">專業團隊</a></li>
+          <li><a href="services.html" class="nav-link">服務項目</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">聯絡方式</a></li>
+          <li class="nav-cta-item">
+            <a href="contact.html#line-booking" class="btn btn-primary btn-sm nav-cta">LINE 預約試教</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">一對一顧問配對</span>
+        <h1>聯絡我們 — 加入官方 LINE@，為孩子預約合適的陪讀老師</h1>
+        <p>
+          告訴我們孩子的年級、區域與想改善的寫作業困擾，顧問將於服務時段內提供清晰試教費用計算與合適師資建議。
+        </p>
+      </div>
+    </section>
+
+    <section id="line-booking" class="section" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">官方 LINE@ 諮詢入口</span>
+          <h2 id="booking-heading" class="section-title">掃描 QR Code 或使用右側小幫手快速整理需求</h2>
+        </div>
+
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="qr-box">
+              <div class="media-frame ratio-1x1">
+                <img
+                  src="./img/placeholder.svg"
+                  data-asset="img/line-qr-placeholder.png"
+                  alt="nini家教網官方 LINE 預約諮詢 QR Code"
+                  class="media-img"
+                  width="480"
+                  height="480"
+                >
+              </div>
+            </div>
+
+            <h3 class="card-title">nini家教網官方 LINE@ 顧問</h3>
+            <p class="card-text">
+              顧問回覆時段：<strong>週一至週六 09:00 – 21:00</strong>（其餘時段留言將於次日優先回覆）。
+            </p>
+
+            <div class="copy-row">
+              <span>官方帳號 ID：</span>
+              <span id="line-official-id" class="line-id-text">@ninitutor</span>
+              <button type="button" id="copy-line-id-btn" class="btn btn-outline btn-sm">複製 ID</button>
+            </div>
+            <p id="line-copy-feedback" class="copy-feedback" aria-live="polite"></p>
+
+            <div class="btn-group">
+              <a
+                href="https://line.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >開啟 LINE 加入好友諮詢</a>
+            </div>
+
+            <div class="notice-box">
+              <strong>提醒：</strong>目前 LINE@ ID 與連結為官網示範佔位，正式上線前可隨時替換為實際官方帳號網址；全站交易皆採現場現金結算，不會透過連結索取信用卡資訊。
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">LINE 諮詢前需求小幫手（純前端複製工具）</h3>
+            <p class="card-text">
+              不確定怎麼開口詢問？填選下方四項資訊後點擊按鈕，系統會自動幫您整理成清楚訊息並複製，直接貼到 LINE 即可完成預約詢價。
+            </p>
+
+            <form id="inquiry-helper-form">
+              <div class="form-group">
+                <label for="parent-name">家長稱呼</label>
+                <input
+                  type="text"
+                  id="parent-name"
+                  name="parentName"
+                  class="form-control"
+                  placeholder="例如：陳媽媽 / 林先生"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="student-grade">孩子目前年級</label>
+                <select id="student-grade" name="studentGrade" class="form-control">
+                  <option value="國小一年級">國小一年級（小一）</option>
+                  <option value="國小二年級">國小二年級（小二）</option>
+                  <option value="國小三年級">國小三年級（小三）</option>
+                  <option value="國小四年級">國小四年級（小四）</option>
+                  <option value="國小五年級">國小五年級（小五）</option>
+                  <option value="國小六年級">國小六年級（小六）</option>
+                </select>
+              </div>
+
+              <fieldset class="form-fieldset">
+                <legend class="form-legend">最想協助的重點（可複選）</legend>
+                <div class="checkbox-group">
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="goal" value="每日作業陪讀與專注力" checked>
+                    每日作業陪讀與專注力
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="goal" value="自主讀書與收書包習慣">
+                    自主讀書與收書包習慣
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="goal" value="數學弱科與題意理解">
+                    數學弱科與題意理解
+                  </label>
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="goal" value="國語閱讀與考前複習">
+                    國語閱讀與考前複習
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-group">
+                <label for="area-time">居住地區與希望上課時段</label>
+                <input
+                  type="text"
+                  id="area-time"
+                  name="areaTime"
+                  class="form-control"
+                  placeholder="例如：台北市大安區／週二、週四 17:30–19:30"
+                >
+              </div>
+
+              <button type="submit" class="btn btn-accent">產生並複製 LINE 預約訊息</button>
+              <p id="form-copy-feedback" class="copy-feedback" aria-live="polite"></p>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header is-centered">
+          <span class="eyebrow">預約前必看 FAQ</span>
+          <h2 id="faq-heading" class="section-title">試教時間、現金費用與更換老師常見問題</h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="true"
+              aria-controls="faq-answer-1"
+            >
+              <span>Q1. 試教需要多久？費用怎麼計算？</span>
+              <span class="faq-icon" aria-hidden="true">−</span>
+            </button>
+            <div id="faq-answer-1" class="faq-answer">
+              <p>
+                單次試教建議安排 <strong>60 分鐘</strong>（包含 40 分鐘實際引導互動＋20 分鐘與家長對焦孩子學習習慣診斷）。費用依正式年級時薪標準按單堂計算，實際金額會在預約前透過 LINE 明確告知，絕不臨時加價。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-2"
+            >
+              <span>Q2. 可以刷卡或線上轉帳嗎？現金在什麼時候支付？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-answer-2" class="faq-answer" hidden>
+              <p>
+                本平台採「<strong>現金為主</strong>」的單純結算方式，不串接線上刷卡或預收大額綁約點數。首次試教於當日下課後現場支付現金；正式排課後可依家長方便選擇單堂現結或固定週期月結現金。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-3"
+            >
+              <span>Q3. 如果試教後發現老師跟孩子磁場不合怎麼辦？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-answer-3" class="faq-answer" hidden>
+              <p>
+                試教的目的正是確認師生互動是否順暢。若覺得風格或節奏不合適，只需結算該次試教費用即可結束，無任何綁約或違約金，也能請顧問免費重新媒合下一位適合的老師。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button
+              type="button"
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-4"
+            >
+              <span>Q4. 孩子臨時生病或學校有活動需要請假怎麼處理？</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-answer-4" class="faq-answer" hidden>
+              <p>
+                只要於約定上課前提前透過 LINE 通知老師或顧問改期，皆不扣任何費用，我們會協助另外協調合適時段補課或調整當週安排。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">nini家教網</p>
+          <p>
+            專注國小全科陪讀與學習習慣養成，以透明試教規則與單純現金結算機制，成為忙碌家長最安心的教育夥伴。
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">網站導覽</p>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="team.html">專業團隊</a></li>
+            <li><a href="services.html">服務項目與試教計費</a></li>
+            <li><a href="contact.html">聯絡方式與常見問題</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">預約與收費資訊</p>
+          <ul class="footer-links">
+            <li>官方 LINE@ ID：@ninitutor（示範帳號）</li>
+            <li>顧問回覆時段：週一至週六 09:00–21:00</li>
+            <li>收費方式：現金為主（單堂／月結現場結算）</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 nini家教網 版權所有</span>
+        <span>純靜態品牌官網｜國小全科陪讀・學習習慣養成</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
