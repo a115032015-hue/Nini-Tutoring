@@ -377,6 +377,10 @@ p {
   object-fit: cover;
 }
 
+.media-img-nini {
+  object-position: 48% 25%;
+}
+
 /* ===== 卡片元件 ===== */
 .card {
   background-color: var(--color-surface);
@@ -567,6 +571,44 @@ p {
   color: var(--color-primary);
   font-weight: 600;
   margin-bottom: 0;
+}
+
+.profile-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: center;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.profile-media {
+  max-width: 280px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.profile-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  margin-bottom: 0;
+  color: var(--color-text);
+}
+
+.profile-highlights {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
 }
 
 .guarantee-box {
@@ -864,6 +906,16 @@ p {
     align-items: center;
     justify-content: space-between;
     padding: 2.25rem 2.5rem;
+  }
+
+  .profile-card {
+    grid-template-columns: 280px 1fr;
+    gap: 2.25rem;
+    padding: 2.25rem;
+  }
+
+  .profile-media {
+    margin-inline: 0;
   }
 }
 

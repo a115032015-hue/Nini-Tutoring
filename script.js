@@ -100,7 +100,7 @@
         var lineId = lineIdEl.textContent.trim();
         navigator.clipboard.writeText(lineId).then(function () {
           if (idFeedbackEl) {
-            idFeedbackEl.textContent = '已複製官方 LINE ID：' + lineId;
+            idFeedbackEl.textContent = '已複製 LINE ID：' + lineId;
           }
         });
       });
